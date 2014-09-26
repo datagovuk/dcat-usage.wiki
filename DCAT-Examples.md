@@ -1,0 +1,53 @@
+Here are some example snippets of DCAT showing useful patterns. We intend to discuss and iterate these, so they become example of best practise, although at the start they may not be very good! So please raise [issues](https://github.com/datagovuk/dcat-usage/issues) to question and suggest improvements.
+
+## Distribution links
+
+### Download URL
+
+This is the simplest case - the data is in a file that you can GET at the URL.
+
+   :dataset-001-csv
+       a dcat:Distribution ;
+       dcat:downloadURL <http://www.example.org/files/001.csv> ;
+       .
+
+(from http://www.w3.org/TR/vocab-dcat/#example )
+
+Example:
+* http://data.highways.gov.uk/ha-roadworks/ha-roadworks_2013_07_29.xml
+* Roadworks planned for week commencing 29th July 2013 (UK)
+* This data was published as an easily downloadable file. It will not change.
+
+### Landing page
+
+http://www.w3.org/TR/vocab-dcat/#example-landing-page
+
+A landing page provides in-direct access to the data. There are several reasons publishers tend to use a landing page - here they are discussed:
+
+* It provides metadata and context (such as limitations and caveats) for the data. This can be very important for not misinterpreting data. UK has law that ensures the Office for National Statistics always provides this metadata with the data. I think this information should be put into the catalogue record (e.g. description field) or in a document that the catalogue record links to.
+
+* When there are lots of data links, it can be convenient when inputting metadata into a catalogue to only provide the one link to the landing page. I think data providers to publish their metadata in machine readable format, such as DCAT via RDFA or API, so that all the direct data links make it into the centralized catalogue.
+
+* It is a central 'home' page for the dataset, going beyond data/metadata, such as a place to discuss the data. I think that if publishers can commit the resources to managing this 'home' for the data then this is a positive. If it is just data and metadata then it may be better for them to simply use the central portal as the 'official home' for the data, where hopefully there is facility for discussion and feedback.
+
+* Ask the user questions. This might be to choose the format to receive it in, or which slice of the data is wanted. This can be helpful when datasets are large, such as each month of police.uk's data is 1 GB, so offering a service to provide smaller geographical chunks is useful to users. Or 
+
+So whilst landing pages have their place, it is MORE important that the links to the data themselves are catalogued. When a direct link to data is provided, it makes it machine-accessible in bulk, allowing for automatic and bulk operations, such as providing cache of the data, putting it in a datastore to provide basic API access, analysis of the data across a datastore, detecting updates etc.
+
+Example HSCIC:
+* http://www.hscic.gov.uk/searchcatalogue?productid=15165
+* Landing page provides in-direct access to the data. Ideally the download URL (i.e. to the XLSX file) are catalogued as well as this download page. 
+
+Example police.uk:
+* http://data.police.uk/data/
+* Landing page is a form for slicing the data by place and date, with the option to include outcomes. It is worth noting that it helpfully also provides direct access to the data in bulk here: http://data.police.uk/data/archive/
+
+Example Met Office:
+* http://data.gov.uk/metoffice-data-archive
+* Landing page is a form to get a slice for a particular dataset, place and date/time.
+
+### Data updates in-place
+
+e.g. New data is appended every day: http://data.carbonculture.net/orgs/cabinet-office/70-whitehall/reports/elec00.csv
+
+e.g. Real-time data API for bus arrivals at bus stops (London), described here: https://www.tfl.gov.uk/cdn/static/cms/documents/tfl-live-bus-and-river-bus-arrivals-api-documentation.pdf
