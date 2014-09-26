@@ -1,16 +1,16 @@
 Here are some example snippets of DCAT showing useful patterns. We intend to discuss and iterate these, so they become example of best practise, although at the start they may not be very good! So please raise [issues](https://github.com/datagovuk/dcat-usage/issues) to question and suggest improvements.
 
-## Distribution links
+## Links to data
 
 ### Download URL
 
 This is the simplest case - the data is in a file that you can GET at the URL.
-
+```
    :dataset-001-csv
        a dcat:Distribution ;
        dcat:downloadURL <http://www.example.org/files/001.csv> ;
        .
-
+```
 (from http://www.w3.org/TR/vocab-dcat/#example )
 
 Example:
@@ -19,8 +19,15 @@ Example:
 * This data was published as an easily downloadable file. It will not change.
 
 ### Landing page
-
+```
+   :dataset-002 
+       a dcat:Dataset ;
+       dcat:landingPage <http://example.org/dataset-002.html> ;
+       .
+```
 http://www.w3.org/TR/vocab-dcat/#example-landing-page
+
+i.e. the landing page is a property of the Dataset - it is not a Distribution.
 
 A landing page provides in-direct access to the data. There are several reasons publishers tend to use a landing page - here they are discussed:
 
@@ -44,9 +51,41 @@ Example police.uk:
 
 Example Met Office:
 * http://data.gov.uk/metoffice-data-archive
-* Landing page is a form to get a slice for a particular dataset, place and date/time.
+* Landing page is a form to get a slice for a particular dataset, place and date/time. There doesn't appear to be a bulk download option.
+
+### APIs
+
+How to express a custom API e.g. SPARQL endpoint. DCAT spec suggests using "dcat:accessURL". 
+```
+   :dataset-1 
+       a dcat:Distribution ;
+       dcat:accessURL <http://example.org/geopedia/sparql> ;
+       dcat:mediaType "application/sparql-query" ;
+       .
+```
+However it's also been suggested to use VoID or even PROV: https://code.google.com/p/void-impl/issues/detail?id=110
+```
+dcat:distribution [
+         a sd:NamedGraph;
+         sd:name <http://dbpedia.org/> ;
+         prov:atLocation <http://example.org/geopedia/sparql>;   # Where, the understanding is that there is some [ a sd:Service; sd:endpoint <http://example.org/geopedia/sparql> ]
+  ];
+```
+Or have I misinterpreted that?
+
+### Slices of the dataset
+
+Where the dataset has been sliced by time or location, how to express that in DCAT?
+
+### Multiformat data
+
+It is reasonably common to publish a dataset in several different formats. e.g. a list of council buildings in both XML and CSV format. Or spend transaction data in CSV and PDF.
+
+Can DCAT express "this is the same data, but in a different format"? (i.e. as opposed to two different slices of the dataset)
 
 ### Data updates in-place
+
+Can we express that the data behind the URL changes? It would be useful knowledge that it shouldn't be cached or put in a datastore, for example.
 
 e.g. New data is appended every day: http://data.carbonculture.net/orgs/cabinet-office/70-whitehall/reports/elec00.csv
 
