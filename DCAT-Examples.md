@@ -63,7 +63,14 @@ How to express a custom API e.g. SPARQL endpoint. DCAT spec suggests using "dcat
        dcat:mediaType "application/sparql-query" ;
        .
 ```
-However it's also been suggested to use VoID or even PROV: https://code.google.com/p/void-impl/issues/detail?id=110
+However it's also been suggested to use VoID:
+```
+   :dataset-1 
+       a dcat:Dataset ;
+       void:sparqlEndpoint <http://opendatacommunities.org/sparql" ;
+       .
+``` (from http://opendatacommunities.org/data/administrative-geography.rdf )
+ or even PROV: https://code.google.com/p/void-impl/issues/detail?id=110
 ```
 dcat:distribution [
          a sd:NamedGraph;
@@ -71,11 +78,13 @@ dcat:distribution [
          prov:atLocation <http://example.org/geopedia/sparql>;   # Where, the understanding is that there is some [ a sd:Service; sd:endpoint <http://example.org/geopedia/sparql> ]
   ];
 ```
-Or have I misinterpreted that?
+Or have I misinterpreted that last one?
 
 ### Slices of the dataset
 
 Where the dataset has been sliced by time or location, how to express that in DCAT?
+
+ODC suggests http://purl.org/dc/terms/spatial
 
 ### Multiformat data
 
