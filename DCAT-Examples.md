@@ -69,7 +69,8 @@ However it's also been suggested to use VoID:
        a dcat:Dataset ;
        void:sparqlEndpoint <http://opendatacommunities.org/sparql" ;
        .
-``` (from http://opendatacommunities.org/data/administrative-geography.rdf )
+```
+ (from [OpenDataCommunities](http://opendatacommunities.org/data/administrative-geography.rdf))
  or even PROV: https://code.google.com/p/void-impl/issues/detail?id=110
 ```
 dcat:distribution [
