@@ -93,6 +93,10 @@ It is reasonably common to publish a dataset in several different formats. e.g. 
 
 Can DCAT express "this is the same data, but in a different format"? (i.e. as opposed to two different slices of the dataset)
 
+Example: Defra geodata
+* available equally as ESRI Shapefile, MapInfo TAB or GML
+* http://www.geostore.com/environment-agency/WebStore?xml=environment-agency/xml/ogcDataDownload.xml
+
 ### Data updates in-place
 
 Can we express that the data behind the URL changes? It would be useful knowledge that it shouldn't be cached or put in a datastore, for example.
