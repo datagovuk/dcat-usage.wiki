@@ -9,3 +9,6 @@ Australia
 * records made available in DCAT e.g. http://data.gov.au/dataset/6b992102-1163-46dc-bbe0-bb997d2ffdb4.rdf
 
 OGP G8 metadata mapping - https://github.com/project-open-data/G8_Metadata_Mapping
+
+Aragon (Spain)
+* Using EU's DCAT-AP examples: http://opendata.aragon.es/public/documentos/Technical_Guide_v1.02_en.pdf
