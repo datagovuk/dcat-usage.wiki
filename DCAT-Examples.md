@@ -108,3 +108,9 @@ e.g. New data is appended every day: http://data.carbonculture.net/orgs/cabinet-
 e.g. New data is appended every month: http://data.gov.uk/dataset/provisional-monthly-hospital-episode-statistics-for-admitted-patient-care-outpatient-and-accident
 
 e.g. New data is appended every year: http://www.ons.gov.uk/ons/rel/vsob2/civil-partnership-statistics--united-kingdom/2013/rtd-formations.xls
+
+### Doesn't update
+
+e.g. Borehole data, collected in 1970's and remains accurate enough not to update: http://data.gov.uk/dataset/coal-authority-borehole-log-data
+
+e.g. River basin catchment areas: http://data.gov.uk/dataset/afbi-primary-river-basin-catchments-ni-inspire-view-service
