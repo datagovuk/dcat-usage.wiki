@@ -1,4 +1,4 @@
-Here are some example snippets of DCAT showing useful patterns. We intend to discuss and iterate these, so they become example of best practise, although at the start they may not be very good! So please raise [issues](https://github.com/datagovuk/dcat-usage/issues) to question and suggest improvements.
+Here are some example snippets of DCAT showing useful patterns. We intend to discuss and iterate these, so they become example of best practice, although at the start they may not be very good! So please raise [issues](https://github.com/datagovuk/dcat-usage/issues) to question and suggest improvements.
 
 ## Links to data
 
@@ -52,6 +52,10 @@ Example police.uk:
 Example Met Office:
 * http://data.gov.uk/metoffice-data-archive
 * Landing page is a form to get a slice for a particular dataset, place and date/time. There doesn't appear to be a bulk download option.
+
+Example BonVacantia:
+* https://www.gov.uk/government/statistical-data-sets/unclaimed-estates-list
+* Landing page contains a link to data. The URL to the data is contained in that web page and the URL changes daily with the updated data.
 
 ### APIs
 
