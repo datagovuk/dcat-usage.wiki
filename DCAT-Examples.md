@@ -53,7 +53,7 @@ Example Met Office:
 * http://data.gov.uk/metoffice-data-archive
 * Landing page is a form to get a slice for a particular dataset, place and date/time. There doesn't appear to be a bulk download option.
 
-Example BonVacantia:
+Example Bona Vacantia:
 * https://www.gov.uk/government/statistical-data-sets/unclaimed-estates-list
 * Landing page contains a link to data. The URL to the data is contained in that web page and the URL changes daily with the updated data.
 
