@@ -101,8 +101,10 @@ Example: Defra geodata
 
 Can we express that the data behind the URL changes? It would be useful knowledge that it shouldn't be cached or put in a datastore, for example.
 
+e.g. Real-time data API for bus arrivals at bus stops (London), described here: https://www.tfl.gov.uk/cdn/static/cms/documents/tfl-live-bus-and-river-bus-arrivals-api-documentation.pdf
+
 e.g. New data is appended every day: http://data.carbonculture.net/orgs/cabinet-office/70-whitehall/reports/elec00.csv
 
 e.g. New data is appended every month: http://data.gov.uk/dataset/provisional-monthly-hospital-episode-statistics-for-admitted-patient-care-outpatient-and-accident
 
-e.g. Real-time data API for bus arrivals at bus stops (London), described here: https://www.tfl.gov.uk/cdn/static/cms/documents/tfl-live-bus-and-river-bus-arrivals-api-documentation.pdf
+e.g. New data is appended every year: http://www.ons.gov.uk/ons/rel/vsob2/civil-partnership-statistics--united-kingdom/2013/rtd-formations.xls
