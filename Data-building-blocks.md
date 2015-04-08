@@ -1,7 +1,10 @@
 Things that:
 * describe the structure of data - fields/classes/properties used
 * define field/property properties
-* common between releases of a dataset, or among datasets on the same subject
+These things may well be common/reusable between releases of a dataset, or among datasets on the same subject.
+
+ADMS [describes](http://www.w3.org/TR/vocab-adms/) "semantic assets", defined as highly reusable metadata (e.g. xml schemata, generic data models) and reference data (e.g. code lists, taxonomies, dictionaries, vocabularies). 
+ADMS has a list of "assettypes": https://joinup.ec.europa.eu/svn/adms/ADMS_v1.00/ADMS_SKOS_v1.00.rdf
 
 # Dataset-wide
 
